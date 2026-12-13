@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Career Seisan Operation 3級</title>
+<meta name="description" content="Paket belajar ビジネス・キャリア検定 3級 untuk pekerja Tokutei Ginou manufaktur yang mau naik ke TG2. 47 PDF, ±1.530 halaman, pembahasan bahasa Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --pink:#F43183;
+  --lime:#B8EF43;
+  --cream:#FFF8F0;
+  --dark:#20251F;
+  --dark-2:#2B3229;
+  --pink-soft:#FF8DBA;
+  --rule-dark:rgba(32,37,31,.22);
+  --rule-cream:rgba(255,248,240,.2);
+  --display:"Anton","Archivo",Impact,sans-serif;
+  --body:"Archivo","Zen Kaku Gothic New",system-ui,sans-serif;
+  --jp:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;
+  --serif:"Instrument Serif",Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --gutter:clamp(16px,4vw,56px);
+  --max:1440px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--dark);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.jp{font-family:var(--jp)}
+.mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Buttons — square, heavy, no pills */
+.btn{display:inline-flex;align-items:center;gap:.9em;font-family:var(--body);font-weight:700;font-size:1rem;letter-spacing:.01em;text-decoration:none;padding:1.05em 1.5em;border:2px solid var(--dark);transition:transform .15s ease, box-shadow .15s ease}
+.btn-dark{background:var(--dark);color:var(--cream);box-shadow:6px 6px 0 var(--lime)}
+.btn-dark:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--lime)}
+.btn .arr{font-family:var(--mono);font-weight:500}
+.link-under{font-weight:600;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+
+/* Section index label (editorial folio) */
+.folio{display:flex;align-items:center;gap:14px}
+.folio .n{font-family:var(--display);font-size:1.1rem;line-height:1}
+.folio .rule{flex:0 0 48px;height:2px;background:currentColor}
+
+/* ============ HERO ============ */
+.hero{background:var(--pink);color:var(--cream);position:relative;overflow:hidden}
+.mast{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding-block:20px;border-bottom:2px solid var(--dark)}
+.mast .brand{font-family:var(--display);font-size:1.25rem;letter-spacing:.02em;line-height:1;color:var(--dark)}
+.mast .brand span{color:var(--cream)}
+.mast .issue{color:var(--dark)}
+.mast .order{justify-self:end;color:var(--dark);text-decoration:none;font-weight:700;border-bottom:2px solid var(--dark)}
+
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:clamp(16px,3vw,48px);align-items:end;padding-top:clamp(28px,4vw,56px)}
+.hero-copy{padding-bottom:clamp(36px,5vw,72px);position:relative;z-index:2}
+.kicker{color:var(--dark);margin-bottom:clamp(18px,2.4vw,32px);display:flex;gap:12px;flex-wrap:wrap}
+.kicker b{font-weight:500;background:var(--dark);color:var(--lime);padding:3px 8px}
+h1.headline{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(3.1rem,7.4vw,8.6rem);line-height:.86;letter-spacing:-.005em}
+h1.headline span{display:block;white-space:nowrap}
+h1.headline .l2{padding-left:.55em}
+h1.headline .l3{color:transparent;-webkit-text-stroke:2px var(--cream);padding-left:1.6em}
+h1.headline .l4{display:inline-block;background:var(--lime);color:var(--dark);padding:.06em .14em .0em;margin:.08em 0 .06em -.14em}
+h1.headline .l5{color:var(--dark)}
+.lede{margin-top:clamp(22px,2.6vw,36px);max-width:34em;font-size:clamp(1rem,1.25vw,1.15rem);color:var(--cream)}
+.lede .jp{font-weight:700}
+.ctas{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}
+.ctas .link-under{color:var(--dark)}
+
+/* Art direction composition */
+.art{position:relative;align-self:stretch;min-height:clamp(400px,42vw,600px);margin-right:calc(-1 * var(--gutter))}
+.art .block{position:absolute;inset:5% 0 0 16%;background-color:var(--lime);
+  background-image:linear-gradient(var(--rule-dark) 1px,transparent 1px),linear-gradient(90deg,var(--rule-dark) 1px,transparent 1px);
+  background-size:36px 36px;background-position:-1px -1px}
+.art .block::after{content:"";position:absolute;left:0;right:0;bottom:22%;height:2px;background:var(--dark)}
+.art .worker{position:absolute;left:4%;bottom:0;width:64%;height:auto}
+.art .book{position:absolute;right:6%;bottom:2%;width:50%;height:auto;transform:rotate(5deg);transform-origin:bottom center;filter:drop-shadow(-14px 18px 0 rgba(32,37,31,.25))}
+.art .vert{position:absolute;left:4%;top:6%;writing-mode:vertical-rl;font-family:var(--jp);font-weight:900;font-size:clamp(1rem,1.5vw,1.35rem);letter-spacing:.42em;color:var(--cream)}
+.art .fig{position:absolute;top:calc(5% + 16px);right:calc(var(--gutter) + 4px);color:var(--dark);text-align:right}
+.art .fig strong{display:block;font-family:var(--display);font-weight:400;font-size:2.4rem;letter-spacing:0;line-height:1;text-transform:none}
+.art .tag{position:absolute;top:30%;right:calc(var(--gutter) - 6px);background:var(--dark);color:var(--cream);padding:10px 12px;transform:rotate(-4deg);max-width:13em;line-height:1.4}
+.art .tag b{color:var(--lime);font-weight:500}
+
+/* Stat band */
+.stats{background:var(--dark);color:var(--cream);position:relative;z-index:3}
+.stats ul{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats li{padding:22px 20px 24px;border-left:1px solid var(--rule-cream)}
+.stats li:first-child{border-left:0;padding-left:0}
+.stats .num{font-family:var(--display);font-size:clamp(2.2rem,3.6vw,3.4rem);line-height:1;color:var(--lime)}
+.stats .lab{margin-top:8px;color:rgba(255,248,240,.75)}
+
+/* ============ TICKER ============ */
+.ticker{background:var(--lime);color:var(--dark);border-bottom:2px solid var(--dark);overflow:hidden}
+.ticker .track{display:flex;width:max-content;animation:tick 48s linear infinite}
+.ticker .set{display:flex;align-items:center;gap:28px;padding:16px 14px;font-family:var(--jp);font-weight:900;font-size:1.35rem;white-space:nowrap}
+.ticker .dot{width:10px;height:10px;background:var(--pink);flex:none}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker .track{animation:none}}
+
+/* ============ 02 PROBLEM ============ */
+.problem{padding-block:clamp(44px,5.5vw,80px) clamp(36px,4.5vw,64px)}
+.problem-top{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);align-items:start}
+.problem .folio{color:var(--pink)}
+.big-index{font-family:var(--display);font-size:clamp(7rem,17vw,15rem);line-height:.8;color:var(--pink);margin-top:20px}
+.pull{font-family:var(--serif);font-size:clamp(2rem,4vw,3.8rem);line-height:1.02;letter-spacing:-.01em}
+.pull em{font-style:italic;color:var(--pink)}
+.pull .jp{font-family:var(--jp);font-weight:900;font-size:.82em;letter-spacing:-.02em;background:linear-gradient(transparent 62%,var(--lime) 62%)}
+.pains{margin-top:clamp(28px,3.5vw,48px);display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--dark)}
+.pains li{padding:18px 26px 4px 0;border-right:1px solid var(--rule-dark)}
+.pains li + li{padding-left:26px}
+.pains li:last-child{border-right:0}
+.pains .rn{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--pink);line-height:1}
+.pains h3{font-family:var(--body);font-weight:700;font-size:1.3rem;line-height:1.2;margin:12px 0 10px}
+.pains p{color:#4a5147;font-size:1rem}
+.adv-head{margin-top:clamp(32px,4vw,56px);color:var(--pink)}
+.adv{margin-top:18px;display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--dark)}
+.adv li{padding:18px 22px 18px 0;border-bottom:1px solid var(--rule-dark);display:grid;grid-template-columns:2.6em 1fr;gap:4px 10px;align-content:start}
+.adv li:nth-child(3n+2),.adv li:nth-child(3n+3){padding-left:22px;border-left:1px solid var(--rule-dark)}
+.adv b{grid-row:1 / 3;font-family:var(--display);font-weight:400;font-size:1.7rem;line-height:1;color:var(--pink)}
+.adv h3{font-size:1.08rem;font-weight:700;line-height:1.25}
+.adv p{font-size:.94rem;color:#4a5147}
+.adv-cta{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+.btn-lime{background:var(--lime);color:var(--dark);border-color:var(--lime);box-shadow:6px 6px 0 var(--pink);margin-top:28px}
+.btn-lime:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--pink)}
+
+/* ============ 03 CONTENTS ============ */
+.contents{background:var(--dark);color:var(--cream);padding-block:clamp(44px,5.5vw,80px)}
+.contents .folio{color:var(--lime)}
+.contents-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px;margin-top:20px;padding-bottom:20px;border-bottom:2px solid var(--cream)}
+.contents h2{font-family:var(--display);font-weight:400;font-size:clamp(3rem,6.5vw,6rem);line-height:.84;text-transform:uppercase}
+.contents h2 .p{color:var(--pink)}
+.mokuji{font-family:var(--jp);font-weight:900;font-size:clamp(2rem,3.6vw,3.4rem);line-height:1;writing-mode:vertical-rl;color:var(--lime);letter-spacing:.1em}
+.toc li{display:grid;grid-template-columns:110px minmax(0,1.1fr) minmax(0,1fr) 130px;gap:24px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--rule-cream);position:relative;transition:background .2s ease, padding .2s ease}
+.toc li:hover{background:var(--pink);padding-inline:18px}
+.toc li:hover .tn{color:var(--dark)}
+.toc .tn{font-family:var(--display);font-size:2.6rem;line-height:1;color:var(--pink);transition:color .2s ease}
+.toc .tt{font-family:var(--body);font-weight:700;font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.15}
+.toc .tt .jp{font-weight:900}
+.toc .td{color:rgba(255,248,240,.78);font-size:.98rem}
+.toc li:hover .td{color:var(--cream)}
+.toc .tp{text-align:right;font-family:var(--display);font-size:2rem;line-height:1}
+.toc .tp small{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;margin-left:4px}
+.toc .extra .tn{color:var(--lime)}
+.totals{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px;margin-top:28px}
+.totals .t{font-family:var(--display);font-size:clamp(2.6rem,5.4vw,5rem);line-height:.9;color:var(--lime)}
+.totals .t span{color:var(--cream)}
+.bar{margin-top:28px;display:flex;height:54px;border:2px solid var(--cream)}
+.bar div{display:flex;align-items:center;padding-left:10px;font-family:var(--mono);font-size:.74rem;color:var(--dark);border-right:2px solid var(--dark)}
+.bar div:last-child{border-right:0}
+.bar-cap{margin-top:12px;color:rgba(255,248,240,.65)}
+
+/* ============ 04 PROCESS ============ */
+.process{background:var(--pink);color:var(--dark);padding-block:clamp(44px,5.5vw,80px);overflow:hidden}
+.process-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:end;margin-top:28px}
+.process h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2.4rem,5vw,4.8rem);line-height:.88}
+.process h2 .c{color:var(--cream)}
+.process-head p{font-size:1.06rem;max-width:30em}
+.belt{position:relative;margin-top:clamp(28px,3.5vw,48px);height:26px;background-color:var(--dark);
+  background-image:radial-gradient(circle at 50% 50%, var(--cream) 0 4px, transparent 4.6px);background-size:30px 26px;background-position:0 0;
+  margin-right:calc(-1 * var(--gutter));animation:belt 2.4s linear infinite}
+@keyframes belt{to{background-position:30px 0}}
+@media (prefers-reduced-motion:reduce){.belt{animation:none}}
+.stations{display:grid;grid-template-columns:repeat(5,1fr)}
+.station{padding:26px 22px 8px 0;border-right:2px solid var(--dark);position:relative}
+.station + .station{padding-left:22px}
+.station:last-child{border-right:0}
+.station::before{content:"";position:absolute;top:-34px;left:-1px;width:2px;height:34px;background:var(--dark)}
+.station:first-child::before{display:none}
+.station .kotei{font-family:var(--jp);font-weight:700;font-size:.86rem;letter-spacing:.08em}
+.station .sn{font-family:var(--display);font-size:clamp(2.4rem,3.6vw,3.4rem);line-height:.9;color:var(--cream);margin:4px 0 8px}
+.station h3{font-size:1.18rem;font-weight:700;line-height:1.2;margin-bottom:12px}
+.station ol li{font-size:.92rem;line-height:1.4;padding:6px 0 6px 2.4em;border-top:1px solid rgba(32,37,31,.28);position:relative}
+.station ol li b{position:absolute;left:0;top:8px;font-family:var(--mono);font-weight:500;font-size:.78rem}
+.rule-note{margin-top:clamp(24px,3vw,40px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;background:var(--dark);color:var(--cream);padding:24px 28px}
+.rule-note .stamp-s{font-family:var(--jp);font-weight:900;font-size:2rem;color:var(--lime);border:3px solid var(--lime);padding:4px 10px;transform:rotate(-6deg)}
+.rule-note p{font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.2}
+.rule-note p em{color:var(--pink-soft)}
+
+/* ============ 05 MAKER ============ */
+.maker{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:440px;border-bottom:2px solid var(--dark)}
+.maker{overflow:hidden}
+.maker-art{background-color:var(--lime);position:relative;
+  background-image:repeating-linear-gradient(-45deg, transparent 0 22px, rgba(32,37,31,.08) 22px 24px)}
+.maker-art .worker{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:90%;width:auto;max-width:96%}
+.maker-art .fig{position:absolute;top:28px;left:28px}
+.maker-art .vert{position:absolute;right:26px;top:28px;writing-mode:vertical-rl;font-family:var(--jp);font-weight:900;font-size:1.25rem;letter-spacing:.4em}
+.hanko{position:absolute;right:-56px;bottom:110px;width:150px;height:150px;transform:rotate(-12deg);z-index:2}
+.maker-copy{padding:clamp(40px,5vw,72px) var(--gutter) clamp(40px,5vw,72px) clamp(40px,6vw,96px);display:flex;flex-direction:column;justify-content:center;max-width:860px}
+.maker .folio{color:var(--pink)}
+.maker h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2.2rem,4vw,3.8rem);line-height:.92;margin:20px 0 20px}
+.maker h2 .p{color:var(--pink)}
+.maker-copy p{font-size:1.08rem;max-width:34em}
+.maker-copy p + p{margin-top:16px}
+.maker-copy .sig{margin-top:32px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.maker-copy .sig .jp{font-weight:900;font-size:2rem;color:var(--pink)}
+.maker-copy .sig span{font-family:var(--serif);font-style:italic;font-size:1.3rem}
+
+/* ============ 06 PRICE ============ */
+.price{background:var(--pink);color:var(--dark);padding-block:clamp(44px,5.5vw,80px);position:relative;overflow:hidden}
+.price .folio{color:var(--cream)}
+.price-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:center;margin-top:28px}
+.price .eyebrow{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,2.4vw,2.1rem);color:var(--cream)}
+.price .amount{display:inline-flex;align-items:center;gap:.18em;font-family:var(--display);font-size:clamp(2.8rem,7vw,6.6rem);line-height:1;color:var(--lime);background:var(--dark);padding:.14em .28em .1em;margin-top:14px;letter-spacing:-.005em;box-shadow:8px 8px 0 var(--lime);animation:glow 1.6s ease-in-out infinite}
+.price .amount small{font-size:.45em;align-self:flex-end;margin-bottom:.22em;margin-left:-.12em}
+.blink-dot{width:.22em;height:.22em;background:var(--lime);flex:none;animation:blink 1s steps(2,start) infinite}
+@keyframes glow{0%,100%{text-shadow:0 0 0 rgba(184,239,67,0);box-shadow:8px 8px 0 var(--lime)}50%{text-shadow:0 0 18px rgba(184,239,67,.85),0 0 42px rgba(184,239,67,.45);box-shadow:8px 8px 0 var(--lime),0 0 34px rgba(184,239,67,.55)}}
+@keyframes blink{to{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.price .amount,.blink-dot{animation:none}}
+.price .note{margin-top:24px;max-width:30em;font-size:1rem}
+.price .btn{margin-top:28px;width:100%;justify-content:space-between;font-size:1.12rem}
+
+/* ============ 07 FAQ ============ */
+
+/* ============ FOOTER ============ */
+footer{background:var(--dark);color:var(--cream);padding-block:clamp(40px,5vw,64px) 28px;overflow:hidden}
+.foot-big{font-family:var(--jp);font-weight:900;font-size:clamp(3.4rem,11vw,10rem);line-height:.9;color:var(--pink);letter-spacing:-.04em;white-space:nowrap}
+.foot-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-top:28px;padding-top:24px;border-top:1px solid var(--rule-cream)}
+.foot-row p{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,2.4vw,2rem)}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1100px){
+  .toc li{grid-template-columns:80px minmax(0,1fr) 110px}
+  .toc .td{grid-column:2 / 3;grid-row:2}
+  .toc .tp{grid-row:1 / 3;grid-column:3}
+  .stations{grid-template-columns:1fr 1fr}
+  .station{border-right:0;border-bottom:2px solid var(--dark);padding:24px 18px 12px 0 !important}
+  .station:nth-child(odd){border-right:2px solid var(--dark)}
+  .station:nth-child(even){padding-left:22px !important}
+  .station::before{display:none}
+  .station:last-child{grid-column:1 / -1;border-right:0;border-bottom:0}
+}
+@media (max-width:900px){
+  .mast{grid-template-columns:1fr auto}
+  .mast .issue{display:none}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-copy{padding-bottom:8px}
+  h1.headline{font-size:clamp(3rem,13.4vw,7rem)}
+  .art{min-height:clamp(340px,90vw,500px);margin-left:calc(-1 * var(--gutter))}
+  .art .block{inset:4% 0 0 10%}
+  .art .worker{width:62%;left:6%}
+  .art .book{width:46%;right:7%}
+  .art .tag{top:24%}
+  .stats ul{grid-template-columns:1fr 1fr}
+  .stats li{border-left:0;padding-left:0;border-top:1px solid var(--rule-cream)}
+  .stats li:nth-child(-n+2){border-top:0}
+  .stats li:nth-child(even){padding-left:18px;border-left:1px solid var(--rule-cream)}
+  .problem-top,.process-head,.price-grid{grid-template-columns:1fr}
+  .pains{grid-template-columns:1fr}
+  .adv{grid-template-columns:1fr 1fr}
+  .adv li:nth-child(n){padding:16px 16px 16px 0;border-left:0}
+  .adv li:nth-child(even){padding-left:16px;border-left:1px solid var(--rule-dark)}
+  .pains li{border-right:0;border-bottom:1px solid var(--rule-dark);padding:20px 0 16px !important}
+  .pains li:last-child{border-bottom:0}
+  .maker{grid-template-columns:1fr}
+  .maker-art{min-height:clamp(320px,80vw,440px)}
+  .hanko{right:20px;bottom:24px;width:120px;height:120px}
+  .maker-copy{padding:56px var(--gutter)}
+  .rule-note{grid-template-columns:1fr}
+  .rule-note .stamp-s{justify-self:start}
+  .totals{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .contents-head{grid-template-columns:1fr}
+  .mokuji{display:none}
+  .toc li{grid-template-columns:52px minmax(0,1fr);gap:6px 14px;padding:20px 0}
+  .toc li:hover{padding-inline:10px}
+  .toc .tn{font-size:2rem}
+  .toc .td{grid-column:2}
+  .toc .tp{grid-column:2;grid-row:auto;text-align:left;font-size:1.5rem}
+  .bar div{font-size:0;padding:0}
+  .stations{grid-template-columns:1fr}
+  .station,.station:nth-child(odd),.station:nth-child(even){border-right:0;padding:22px 0 12px !important}
+  .art .tag{display:none}
+  .art .fig strong{font-size:1.8rem}
+    .ctas .btn,.adv-cta .btn,.btn-lime{width:100%;justify-content:space-between}
+  .adv{grid-template-columns:1fr}
+  .adv li:nth-child(even){padding-left:0;border-left:0}
+}
+</style>
+</head>
+<body>
+
+<!-- Reusable illustrations -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Factory worker: 作業着 + safety helmet -->
+    <symbol id="worker" viewBox="0 0 360 520">
+      <path d="M24 520V420c0-66 44-102 104-116h104c60 14 104 50 104 116v100Z" fill="#2B3229"/>
+      <path d="M68 336c-12 40-16 110-14 184M292 336c12 40 16 110 14 184" stroke="#151912" stroke-width="2" fill="none" opacity=".55"/>
+      <path d="M24 452h82M254 452h82" stroke="#B8EF43" stroke-width="8"/>
+      <path d="M146 304l34 62 34-62Z" fill="#FFF8F0"/>
+      <path d="M128 304h18l34 62-30-14-30-30Z" fill="#3A4237"/>
+      <path d="M232 304h-18l-34 62 30-14 30-30Z" fill="#3A4237"/>
+      <path d="M180 366v154" stroke="#151912" stroke-width="3"/>
+      <rect x="250" y="376" width="7" height="32" fill="#F43183"/>
+      <rect x="206" y="394" width="72" height="58" fill="#2B3229" stroke="#151912" stroke-width="2"/>
+      <path d="M206 410h72" stroke="#151912" stroke-width="2"/>
+      <rect x="82" y="398" width="80" height="26" fill="#F43183"/>
+      <text x="122" y="416" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="#FFF8F0">TG1→TG2</text>
+      <path d="M150 248h60v64c-14 10-46 10-60 0Z" fill="#A86A43"/>
+      <ellipse cx="121" cy="216" rx="11" ry="17" fill="#B47650"/>
+      <ellipse cx="239" cy="216" rx="11" ry="17" fill="#B47650"/>
+      <ellipse cx="180" cy="210" rx="60" ry="70" fill="#C68B5E"/>
+      <path d="M120 192q60-14 120 0v22q-60-14-120 0Z" fill="#20251F" opacity=".16"/>
+      <path d="M146 214q12-7 24-2M190 212q12-5 24 2" stroke="#20251F" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="158" cy="229" rx="4.2" ry="5.2" fill="#20251F"/>
+      <ellipse cx="202" cy="229" rx="4.2" ry="5.2" fill="#20251F"/>
+      <path d="M180 234q7 15-2 20" stroke="#99603A" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M165 263q15 9 30 0" stroke="#7A3F25" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+      <path d="M124 226q10 52 56 58 46-6 56-58" stroke="#20251F" stroke-width="3" fill="none" opacity=".75"/>
+      <path d="M108 194c0-64 32-94 72-94s72 30 72 94Z" fill="#FFF8F0"/>
+      <path d="M172 101h16l3 93h-22Z" fill="#F43183"/>
+      <path d="M130 172c2-34 20-56 40-62" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/>
+      <path d="M94 192q86-20 172 0l2 14q-88-18-176 0Z" fill="#E6D8C4"/>
+      <g transform="translate(220 152)">
+        <circle r="15" fill="#B8EF43" stroke="#20251F" stroke-width="2"/>
+        <rect x="-10" y="-3.2" width="20" height="6.4" fill="#20251F"/>
+        <rect x="-3.2" y="-10" width="6.4" height="20" fill="#20251F"/>
+      </g>
+    </symbol>
+
+    <!-- 3D book mockup: Business Career 3級 -->
+    <symbol id="book" viewBox="0 0 420 500">
+      <ellipse cx="210" cy="470" rx="178" ry="16" fill="#20251F" opacity=".22"/>
+      <!-- back book: 品質管理 -->
+      <g transform="translate(52 -26)">
+        <path d="M60 70L300 40v380L60 450Z" fill="#B8EF43" stroke="#20251F" stroke-width="2"/>
+        <path d="M300 40l30 18v378l-30-16Z" fill="#FFF8F0" stroke="#20251F" stroke-width="2"/>
+        <path d="M306 44v378M312 47v378M318 51v378M324 54v378" stroke="#D9CBB8"/>
+      </g>
+      <!-- front book: page block -->
+      <path d="M300 40l30 18v378l-30-16Z" fill="#FFF8F0" stroke="#20251F" stroke-width="2"/>
+      <path d="M305 43v380M310 46v381M315 49v381M320 52v381M325 55v380" stroke="#D9CBB8"/>
+      <!-- front cover in local 240×380 space -->
+      <g transform="matrix(1 -.125 0 1 60 70)">
+        <rect width="240" height="380" fill="#20251F"/>
+        <rect width="240" height="6" fill="#F43183"/>
+        <rect x="10" width="2" height="380" fill="#FFF8F0" opacity=".14"/>
+        <text x="20" y="34" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1.4" fill="#FFF8F0" opacity=".8">TOKUTEI GINOU 2 · 製造業</text>
+        <text x="18" y="98" font-family="Anton, Impact, sans-serif" font-size="50" fill="#FFF8F0">BUSINESS</text>
+        <text x="18" y="148" font-family="Anton, Impact, sans-serif" font-size="50" fill="#F43183">CAREER</text>
+        <text x="20" y="176" font-family="JetBrains Mono, monospace" font-weight="500" font-size="11" letter-spacing="1.5" fill="#B8EF43">SEISAN OPERATION</text>
+        <text x="20" y="198" font-family="Zen Kaku Gothic New, sans-serif" font-weight="700" font-size="13" fill="#FFF8F0">ビジネス・キャリア検定</text>
+        <text x="16" y="296" font-family="Anton, Impact, sans-serif" font-size="118" fill="#B8EF43">3</text>
+        <text x="80" y="292" font-family="Zen Kaku Gothic New, sans-serif" font-weight="900" font-size="54" fill="#B8EF43">級</text>
+        <text x="222" y="246" text-anchor="end" font-family="Zen Kaku Gothic New, sans-serif" font-weight="700" font-size="10" fill="#FFF8F0" opacity=".85">生産管理</text>
+        <text x="222" y="262" text-anchor="end" font-family="Zen Kaku Gothic New, sans-serif" font-weight="700" font-size="10" fill="#FFF8F0" opacity=".85">品質管理</text>
+        <path d="M170 284h52M170 290h40M170 296h52" stroke="#F43183" stroke-width="3"/>
+        <rect y="318" width="240" height="40" fill="#F43183"/>
+        <text x="20" y="343" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="500" fill="#20251F">47 PDF · ±1.530 HLM</text>
+        <text x="222" y="343" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="500" fill="#20251F">ID</text>
+        <text x="20" y="372" font-family="JetBrains Mono, monospace" font-size="7.5" letter-spacing="1.2" fill="#FFF8F0" opacity=".6">PEMBAHASAN BAHASA INDONESIA</text>
+      </g>
+      <path d="M60 70L300 40v380L60 450Z" fill="none" stroke="#20251F" stroke-width="2"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="mast">
+      <div class="brand">BUSINESS CAREER <span>Seisan Operation 3級</span></div>
+      <div class="issue mono">特定技能2号 · 製造業 — Vol. 01</div>
+    </div>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="kicker mono"><b>ビジネス・キャリア検定 3級</b><span>Untuk pekerja TG1 manufaktur</span></p>
+        <h1 class="headline">
+          <span class="l1">Belajar</span>
+          <span class="l2">Business</span>
+          <span class="l3">Career,</span>
+          <span class="l4">Naik Level</span>
+          <span class="l5">di Manufaktur.</span>
+        </h1>
+        <div class="ctas">
+          <a class="link-under" href="#isi">Lihat isi paket ↓</a>
+        </div>
+      </div>
+
+      <div class="art" aria-hidden="true">
+        <div class="block"></div>
+        <div class="vert">生産管理・品質管理</div>
+        <div class="fig mono">Fig. 01<strong>3級</strong></div>
+        <div class="tag mono"><b>47 PDF</b> · ±1.530 hlm<br>pembahasan B. Indonesia</div>
+        <svg class="worker" viewBox="0 0 360 520"><use href="#worker"/></svg>
+        <svg class="book" viewBox="0 0 420 500"><use href="#book"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="wrap">
+      <ul>
+        <li><div class="num">47</div><div class="lab mono">File PDF</div></li>
+        <li><div class="num">±1.530</div><div class="lab mono">Halaman</div></li>
+        <li><div class="num">7</div><div class="lab mono">Periode Reiwa R4–R7</div></li>
+        <li><div class="num">5 / 11</div><div class="lab mono">Tahap / langkah belajar</div></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <div class="set"><span>生産管理</span><i class="dot"></i><span>品質管理</span><i class="dot"></i><span>5S</span><i class="dot"></i><span>QC七つ道具</span><i class="dot"></i><span>PDCA</span><i class="dot"></i><span>工程管理</span><i class="dot"></i><span>在庫管理</span><i class="dot"></i><span>安全衛生</span><i class="dot"></i><span>標準作業</span><i class="dot"></i><span>原価管理</span><i class="dot"></i></div>
+    <div class="set"><span>生産管理</span><i class="dot"></i><span>品質管理</span><i class="dot"></i><span>5S</span><i class="dot"></i><span>QC七つ道具</span><i class="dot"></i><span>PDCA</span><i class="dot"></i><span>工程管理</span><i class="dot"></i><span>在庫管理</span><i class="dot"></i><span>安全衛生</span><i class="dot"></i><span>標準作業</span><i class="dot"></i><span>原価管理</span><i class="dot"></i></div>
+  </div>
+</div>
+
+<main>
+<!-- ============ 02 PROBLEM ============ -->
+<section class="problem">
+  <div class="wrap">
+    <div class="problem-top">
+      <div>
+        <div class="folio mono"><span class="n">02</span><span class="rule"></span>Masalahnya</div>
+      </div>
+      <h2 class="pull">Syarat TG2 manufaktur <em>bukan cuma</em> <span class="jp">評価試験</span>. Ada satu ujian lagi, dan soalnya <em>full bahasa Jepang.</em></h2>
+    </div>
+
+    <ol class="pains">
+      <li>
+        <div class="rn">i.</div>
+        <h3>Kanjinya banyak banget</h3>
+        <p>Soal ビジネス・キャリア検定 walaupun pakai furigana, tetap saja bikin pemula kayak kita susah memahaminya.</p>
+      </li>
+      <li>
+        <div class="rn">ii.</div>
+        <h3>Istilahnya asing</h3>
+        <p>生産管理, 品質管理, PM, BM. Kalau cuma dihafal jawabannya, soalnya diubah sedikit langsung garuk kepala.</p>
+      </li>
+      <li>
+        <div class="rn">iii.</div>
+        <h3>Pembahasan Indonesia langka</h3>
+        <p>Kalau nggak di-bahasa-Indonesia-kan dulu, mana bisa kita paham, apalagi hafalan bahasa Jepang kita masih tipis.</p>
+      </li>
+    </ol>
+
+    <div class="adv-head">
+      <div class="folio mono"><span class="n">→</span><span class="rule"></span>Solusinya ada di paket ini</div>
+    </div>
+    <ul class="adv">
+      <li><b>01</b><h3>Semua soal ada pembahasan B. Indonesia</h3><p>Bukan cuma kunci jawaban. Kamu ngerti kenapa jawabannya itu.</p></li>
+      <li><b>02</b><h3>Soal Reiwa R4–R7 pakai furigana</h3><p>7 periode <span class="jp">前期・後期</span>, kanjinya bisa langsung dibaca.</p></li>
+      <li><b>03</b><h3>7 simulasi + 3 latihan acak</h3><p>Latihan dengan format ujian sebelum hari H.</p></li>
+      <li><b>04</b><h3>Final check 2 buku</h3><p><span class="jp">生産管理オペレーション</span> dan <span class="jp">品質管理</span> untuk pemantapan.</p></li>
+      <li><b>05</b><h3>Urutan belajar 11 langkah</h3><p>Nggak bingung mulai dari mana, tinggal ikuti.</p></li>
+      <li><b>06</b><h3>Dari yang sudah lulus</h3><p>Materi yang benar-benar dipakai sampai lulus. Bisa dibuka di HP.</p></li>
+    </ul>
+    <div class="adv-cta">
+      <a class="btn btn-dark" href="https://lynk.id/anggayanuarrrrrrr" target="_blank" rel="noopener">Order di Lynk.id · Rp590.000 <span class="arr">↗</span></a>
+      <span class="mono">47 PDF · ±1.530 halaman</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 CONTENTS ============ -->
+<section class="contents" id="isi">
+  <div class="wrap">
+    <div class="folio mono"><span class="n">03</span><span class="rule"></span>Isi paket</div>
+    <div class="contents-head">
+      <h2>Isi<br><span class="p">Paket.</span></h2>
+      <div class="mokuji" aria-hidden="true">目次</div>
+    </div>
+
+    <ol class="toc">
+      <li><span class="tn">01</span><span class="tt">Latihan per Batch 1–4</span><span class="td">4 set soal latihan, masing-masing dengan pembahasan.</span><span class="tp">116<small>HLM</small></span></li>
+      <li><span class="tn">02</span><span class="tt">Simulasi Ujian 1–7</span><span class="td">7 simulasi ujian lengkap dengan pembahasan.</span><span class="tp">283<small>HLM</small></span></li>
+      <li><span class="tn">03</span><span class="tt">Latihan Acak <span class="jp">第1–3回</span></span><span class="td">3 set soal acak untuk menguji pemahaman, plus pembahasan.</span><span class="tp">224<small>HLM</small></span></li>
+      <li><span class="tn">04</span><span class="tt">Pembahasan Reiwa R4–R7</span><span class="td">7 periode <span class="jp">前期・後期</span>. Soal diberi furigana, dibahas dalam bahasa Indonesia.</span><span class="tp">801<small>HLM</small></span></li>
+      <li><span class="tn">05</span><span class="tt">Final Check Buku 1 &amp; 2</span><span class="td"><span class="jp">生産管理オペレーション</span> dan <span class="jp">品質管理</span>, untuk pemantapan sebelum ujian.</span><span class="tp">106<small>HLM</small></span></li>
+      <li class="extra"><span class="tn">+</span><span class="tt">Urutan Belajar</span><span class="td">Peta 11 langkah dalam 5 tahap. Tinggal ikuti dari atas ke bawah.</span><span class="tp">1<small>HLM</small></span></li>
+    </ol>
+
+    <div class="totals">
+      <div class="t">47 PDF <span>/</span> ±1.530 HLM</div>
+      <p class="mono" style="color:rgba(255,248,240,.7)">Semua soal ada pembahasan bahasa Indonesia</p>
+    </div>
+    <a class="btn btn-lime" href="https://lynk.id/anggayanuarrrrrrr" target="_blank" rel="noopener">Ambil semua isi paket di Lynk.id <span class="arr">↗</span></a>
+  </div>
+</section>
+
+<!-- ============ 04 PROCESS ============ -->
+<section class="process">
+  <div class="wrap">
+    <div class="folio mono"><span class="n">04</span><span class="rule"></span>Urutan belajar</div>
+    <div class="process-head">
+      <h2>5 tahap. 11 langkah.<br><span class="c">Satu jalur produksi.</span></h2>
+      <p>Belajar ujian itu seperti lini produksi: ada urutannya. Kerjakan dari atas ke bawah, jangan loncat, dan jangan buru-buru lihat pembahasan.</p>
+    </div>
+
+    <div class="belt" aria-hidden="true"></div>
+    <div class="stations">
+      <div class="station">
+        <div class="kotei">工程 1</div><div class="sn">01</div>
+        <h3>Latihan dasar</h3>
+        <ol><li><b>01</b>Latihan Batch 1–4</li><li><b>02</b>Simulasi Ujian 1–7</li></ol>
+      </div>
+      <div class="station">
+        <div class="kotei">工程 2</div><div class="sn">02</div>
+        <h3>Latihan soal &amp; Reiwa</h3>
+        <ol><li><b>03</b>Kerjakan <span class="jp">第1回</span> sampai selesai</li><li><b>04</b>Cocokkan, pahami yang salah</li><li><b>05</b>Pelajari soal Reiwa + pembahasan</li><li><b>06</b>Kerjakan <span class="jp">第2回</span></li><li><b>07</b>Cocokkan dan pahami alasannya</li></ol>
+      </div>
+      <div class="station">
+        <div class="kotei">工程 3</div><div class="sn">03</div>
+        <h3>Ulang dari awal</h3>
+        <ol><li><b>08</b>Baca ulang semua materi dan pembahasan</li></ol>
+      </div>
+      <div class="station">
+        <div class="kotei">工程 4</div><div class="sn">04</div>
+        <h3>Final check</h3>
+        <ol><li><b>09</b>Buku 1 — <span class="jp">生産管理オペレーション</span></li><li><b>10</b>Buku 2 — <span class="jp">品質管理</span></li></ol>
+      </div>
+      <div class="station">
+        <div class="kotei">工程 5</div><div class="sn">05</div>
+        <h3>Ujian terakhir</h3>
+        <ol><li><b>11</b>Kerjakan <span class="jp">第3回</span> sebagai latihan final</li></ol>
+      </div>
+    </div>
+
+    <div class="rule-note">
+      <div class="stamp-s">鉄則</div>
+      <p>Kerjakan sampai selesai dulu, <em>baru</em> cocokkan jawaban. Pahami kenapa yang salah itu salah, dan kenapa yang benar itu benar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 MAKER ============ -->
+<section class="maker">
+  <div class="maker-art" aria-hidden="true">
+    <div class="fig mono">Fig. 03 — 現場</div>
+    <div class="vert">一歩ずつ</div>
+    <svg class="worker" viewBox="0 0 360 520"><use href="#worker"/></svg>
+    <svg class="hanko" viewBox="0 0 150 150">
+      <circle cx="75" cy="75" r="64" fill="none" stroke="#F43183" stroke-width="6"/>
+      <circle cx="75" cy="75" r="54" fill="none" stroke="#F43183" stroke-width="2"/>
+      <text x="75" y="92" text-anchor="middle" font-family="Zen Kaku Gothic New, sans-serif" font-weight="900" font-size="46" fill="#F43183">合格</text>
+    </svg>
+  </div>
+  <div class="maker-copy">
+    <div class="folio mono"><span class="n">05</span><span class="rule"></span>Pembuatnya</div>
+    <h2>Dibuat oleh pekerja pabrik <span class="p">yang sudah lulus.</span></h2>
+    <p>Aku belajar ビジキャリ 3級 sendiri sambil kerja shift. Kanjinya berat, istilahnya asing, dan hampir nggak ada pembahasan bahasa Indonesia.</p>
+    <p>Setelah lulus, semua materi yang aku pakai aku rapikan jadi satu paket, lengkap dengan urutan belajarnya. Supaya kamu nggak perlu mulai dari nol seperti aku dulu.</p>
+    <div class="sig"><span class="jp">一歩ずつ。</span><span>Pelan-pelan, yang penting nggak berhenti.</span></div>
+  </div>
+</section>
+
+<!-- ============ 06 PRICE ============ -->
+<section class="price" id="harga">
+  <div class="wrap">
+    <div class="folio mono"><span class="n">06</span><span class="rule"></span>Ambil paketnya</div>
+    <div class="price-grid">
+      <div>
+        <p class="eyebrow">Paket lengkap Business Career Seisan Operation 3級</p>
+        <p class="amount"><span class="blink-dot" aria-hidden="true"></span>Rp590.000<small>,00</small></p>
+        <p class="note">Bukan jaminan lulus. Ini materi yang aku pakai sampai lulus; hasilnya tetap tergantung latihanmu.</p>
+      </div>
+      <div>
+        <a class="btn btn-dark" href="https://lynk.id/anggayanuarrrrrrr" target="_blank" rel="noopener">Order di Lynk.id <span class="arr">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-big" aria-hidden="true">一歩ずつ。</div>
+    <div class="foot-row">
+      <p>Pelan-pelan, yang penting nggak berhenti.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
